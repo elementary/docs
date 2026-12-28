@@ -120,4 +120,4 @@ This way, we can have multiple constructors without having to repeat the initial
 
 ## See also
 
-- [GObject-style Construction section in the Vala Tutorial](https://wiki.gnome.org/Projects/Vala/Tutorial#GObject-Style_Construction)
+- [GObject-style Construction section in the Vala Tutorial](https://docs.vala.dev/tutorials/main/03-00-object-oriented-programming/03-02-construction#gobject-style-construction)
